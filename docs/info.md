@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-BCD A 7 SEGMENTOS 
+BCD A 7 SEGMENTOS, THIS PROYECT, THIS PROYECT IS A DESING OF A 4-BIT BINARY
 
 ## How to test
 
-BCD A 7 SEGMENTOS 
+BCD A 7 SEGMENTOS, A TRUTH TABLE IS USED TO CONFIRM THE OUTPUTS OF 0-9 
 
 ## External hardware
 
-BCD A 7 SEGMENTOS 
+BCD A 7 SEGMENTOS, IT CAN BE USED WITH A SPEAKER 
